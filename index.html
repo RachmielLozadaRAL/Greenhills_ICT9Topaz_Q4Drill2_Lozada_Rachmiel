@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heat Index Checker</title>
+    <style>
+        body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        max-width: 100%;
+        height: auto;
+        background-image: url(https://cimss.ssec.wisc.edu/satellite-blog/wp-content/uploads/sites/5/2023/08/noaa21_viirs_i05_20230816_083259_Madison.png);
+        background-size: cover;
+        background-position: center;
+    }
+    h1 {
+        color: #333;
+    }
+
+    input {
+        margin-bottom: 10px;
+        padding: 5px;
+        width: 200px;
+    }
+
+    button {
+        padding: 5px 10px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #45a049;
+    }
+
+    p {
+        font-size: 18px;
+        font-weight: bold;
+    }
+    #heat_index_result {
+        color: #805244;
+    }
+    </style>
+</head>
+<body>
+    <h1>Heat Index Checker</h1>
+    <input type="number" id="degree_celsius" placeholder="Enter the temperature in celsius"> <br>
+    <input type="number" id="relative_humidity" placeholder="Enter the relative humidity"> <br>
+    <button onclick="calculateHeatIndex()">Calculate Heat Index</button>
+    <p id="heat_index_result"></p>
+<script src="main.js"></script>
+</body>
+</html>
